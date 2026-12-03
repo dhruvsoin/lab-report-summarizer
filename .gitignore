@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.exe
+*.msi
+.vscode/
+.idea/
