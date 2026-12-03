@@ -15,7 +15,7 @@ Available as a **Streamlit web app** and a **FastAPI REST service**, both built 
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/lab-report-summarizer.git
+git clone https://github.com/dhruvsoin/lab-report-summarizer.git
 cd lab-report-summarizer
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
